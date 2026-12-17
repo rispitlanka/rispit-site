@@ -24,7 +24,7 @@ Component.prototype.template = function (S) {
           {" "}
           <span style={{"display": "flex", "justifyContent": "space-between", "fontSize": "13px", "fontWeight": "700"}}>
             <span>
-              {"Rispit <hello@rispit.com>"}
+              {"Rispit <Contact@rispit.com>"}
             </span>
             <span style={{"color": "#7A808C", "fontWeight": "600"}}>
               {"[Time]"}
@@ -252,16 +252,16 @@ Component.prototype.template = function (S) {
               </svg>
             </DcLink>
             {" "}
-            <DcLink href={"#x"} aria-label={"X"} style={{"width": "34px", "height": "34px", "borderRadius": "10px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
+            <DcLink href={"#facebook"} aria-label={"Facebook"} style={{"width": "34px", "height": "34px", "borderRadius": "10px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
               <svg width={"12"} height={"12"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2.4"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                <path d={"M4 4l16 16M20 4L4 20"} />
+                <path d={"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"} />
               </svg>
             </DcLink>
             {" "}
           </span>
           {" "}
           <span style={{"fontSize": "12px", "lineHeight": "1.6", "fontWeight": "500", "color": "#545A66"}}>
-            {"Rispit · Jaffna, Sri Lanka · [hello@rispit.com]"}
+            {"Rispit · Jaffna, Sri Lanka · Contact@rispit.com"}
             <br />
             {dcStr(dcGet(S, "footerNote"))}
           </span>

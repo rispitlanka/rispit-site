@@ -207,9 +207,9 @@ Component.prototype.template = function (S) {
               <span style={{"fontSize": "11px", "fontWeight": "700", "letterSpacing": "0.08em", "textTransform": "uppercase", "color": "#545A66"}}>
                 {"Email"}
               </span>
-              <span style={{"fontSize": "16px", "fontWeight": "800"}}>
-                {"[hello@rispit.com]"}
-              </span>
+              <DcLink href={"mailto:Contact@rispit.com"} style={{"fontSize": "16px", "fontWeight": "800", "textDecoration": "none", "color": "inherit"}}>
+                {"Contact@rispit.com"}
+              </DcLink>
             </span>
           </div>
           <div style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "16px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)"}}>
@@ -220,11 +220,11 @@ Component.prototype.template = function (S) {
             </span>
             <span style={{"display": "flex", "flexDirection": "column", "gap": "2px"}}>
               <span style={{"fontSize": "11px", "fontWeight": "700", "letterSpacing": "0.08em", "textTransform": "uppercase", "color": "#545A66"}}>
-                {"WhatsApp"}
+                {"Phone"}
               </span>
-              <span style={{"fontSize": "16px", "fontWeight": "800"}}>
-                {"[+94 00 000 0000]"}
-              </span>
+              <DcLink href={"tel:+94775527937"} style={{"fontSize": "16px", "fontWeight": "800", "textDecoration": "none", "color": "inherit"}}>
+                {"+94 77 552 7937"}
+              </DcLink>
             </span>
           </div>
           <div style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "16px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)"}}>

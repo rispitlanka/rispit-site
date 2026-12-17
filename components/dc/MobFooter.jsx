@@ -52,13 +52,13 @@ Component.prototype.template = function (S) {
               </svg>
             </DcLink>
             {" "}
-            <DcLink href={"#x"} aria-label={"X"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
+            <DcLink href={"#facebook"} aria-label={"Facebook"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
               <svg width={"15"} height={"15"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2.4"} strokeLinecap={"round"} aria-hidden={"true"}>
-                <path d={"M4 4l16 16M20 4L4 20"} />
+                <path d={"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"} />
               </svg>
             </DcLink>
             {" "}
-            <DcLink href={"mailto:hello@rispit.com"} aria-label={"Email"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
+            <DcLink href={"mailto:Contact@rispit.com"} aria-label={"Email"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
               <svg width={"17"} height={"17"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                 <path d={"M3 5h18v14H3Z M3 7l9 6 9-6"} />
               </svg>
@@ -132,9 +132,6 @@ Component.prototype.template = function (S) {
               {"Web Apps"}
             </DcLink>
             {" "}
-            <DcLink href={"/services/ecommerce-development"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
-              {"Ecommerce"}
-            </DcLink>
             {" "}
             <DcLink href={"/services/ui-ux-design"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
               {"UI/UX Design"}
@@ -144,13 +141,7 @@ Component.prototype.template = function (S) {
               {"AI Integration"}
             </DcLink>
             {" "}
-            <DcLink href={"/services/content-creation"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
-              {"Content Creation"}
-            </DcLink>
             {" "}
-            <DcLink href={"/services/it-consultation"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
-              {"IT Consultation"}
-            </DcLink>
             {" "}
           </div>
           {" "}
@@ -162,8 +153,12 @@ Component.prototype.template = function (S) {
             {"Get in touch"}
           </span>
           {" "}
-          <DcLink href={"mailto:hello@rispit.com"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
-            {"[hello@rispit.com]"}
+          <DcLink href={"mailto:Contact@rispit.com"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
+            {"Contact@rispit.com"}
+          </DcLink>
+          {" "}
+          <DcLink href={"tel:+94775527937"} style={{"fontSize": "14px", "fontWeight": "600", "textDecoration": "none"}}>
+            {"+94 77 552 7937"}
           </DcLink>
           {" "}
           <DcLink href={"/contact"} style={{"marginTop": "6px", "display": "flex", "alignItems": "center", "gap": "10px", "height": "54px", "padding": "0 14px 0 5px", "borderRadius": "16px", "background": "#C2323F", "color": "#FFFFFF", "fontSize": "15px", "fontWeight": "700", "textDecoration": "none"}}>

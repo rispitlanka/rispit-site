@@ -384,7 +384,7 @@ Component.prototype.template = function (S) {
             </h2>
           </span>
           <p style={{"margin": "0", "fontSize": "15px", "lineHeight": "1.7", "color": "#3B3F47", "fontWeight": "500"}}>
-            {"If you have any questions about these Terms, email us at [hello@rispit.com] or write to us at [Company address]."}
+            {"If you have any questions about these Terms, email us at Contact@rispit.com or write to us at [Company address]."}
           </p>
         </article>
         <div style={{"boxSizing": "border-box", "padding": "20px", "display": "flex", "flexDirection": "column", "gap": "12px", "borderRadius": "22px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)"}}>
@@ -392,9 +392,9 @@ Component.prototype.template = function (S) {
             {"Questions about this page?"}
           </span>
           <span style={{"fontSize": "14px", "fontWeight": "500", "color": "#545A66"}}>
-            {"Email us at [hello@rispit.com] and we'll get back to you."}
+            {"Email us at Contact@rispit.com and we'll get back to you."}
           </span>
-          <DcLink href={"mailto:hello@rispit.com"} style={{"display": "flex", "alignItems": "center", "justifyContent": "center", "gap": "8px", "height": "52px", "padding": "0 20px", "borderRadius": "16px", "background": "#C2323F", "color": "#FFFFFF", "boxShadow": "inset 0 1px 0 rgba(255,255,255,0.28), 0 10px 22px -10px rgba(194,50,63,0.7)", "fontSize": "15px", "fontWeight": "700", "textDecoration": "none"}}>
+          <DcLink href={"mailto:Contact@rispit.com"} style={{"display": "flex", "alignItems": "center", "justifyContent": "center", "gap": "8px", "height": "52px", "padding": "0 20px", "borderRadius": "16px", "background": "#C2323F", "color": "#FFFFFF", "boxShadow": "inset 0 1px 0 rgba(255,255,255,0.28), 0 10px 22px -10px rgba(194,50,63,0.7)", "fontSize": "15px", "fontWeight": "700", "textDecoration": "none"}}>
             <span>
               {"Email us"}
             </span>

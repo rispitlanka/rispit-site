@@ -21,15 +21,10 @@ class Component extends DCLogic {
       'Our products': 'M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8Z'
     };
     const all = [
-      { name: 'Lumora Analytics', group: 'Web apps', type: 'Web app', industry: 'Analytics · Sales', text: 'A sales dashboard that brings a team’s numbers into one clear, real-time view.' },
-      { name: 'Orbitly Assist', group: 'AI', type: 'AI assistant', industry: 'E-commerce · Support', text: 'An AI support assistant that answers customer questions around the clock.' },
-      { name: 'Rispit Flow', group: 'Our products', type: 'Our product', industry: 'Productivity · SaaS', text: 'A simple sprint board that helps small product teams plan and ship every week.', own: true },
-      { name: 'Fernway', group: 'Web apps', type: 'Web app', industry: 'Travel · Booking', text: 'A trip-planning platform that turns scattered bookings into one simple itinerary.' },
-      { name: 'Quantix', group: 'SaaS', type: 'SaaS platform', industry: 'Finance · B2B', text: 'An invoicing tool for small agencies, from quote to paid in a few clicks.' },
-      { name: 'Brightpath', group: 'Mobile apps', type: 'Mobile app', industry: 'Education', text: 'A learning app with short daily lessons and progress tracking for students.' }
+      { name: 'Hunt', href: '/portfolio/hunt', group: 'Mobile apps', type: 'Mobile app', industry: 'Local discovery · UGC', text: 'A map-based app where people find local spots, take photo challenges, and earn perks from nearby businesses.', own: true, img: '/assets/hunt-hero.png' }
     ];
     const sel = this.state.filter;
-    const list = sel === 'All' ? all : all.filter((c) => c.group === sel);
+    const list = sel === 'All' ? all : sel === 'Our products' ? all.filter((c) => c.own) : all.filter((c) => c.group === sel);
     const pattern = [7, 5, 5, 7, 7, 5];
     const cases = list.map((c, i) => ({
       ...c,
@@ -40,9 +35,11 @@ class Component extends DCLogic {
       phLabel: i % 2 === 0 ? '#6B717D' : '#A3242F',
       badge: c.own ? 'Our product' : 'Client project',
       badgeBg: c.own ? '#C2323F' : '#14161A',
-      badgeFg: '#FFFFFF'
+      badgeFg: '#FFFFFF',
+      img: c.img || '',
+      showPh: c.img ? 'false' : 'true'
     }));
-    const filters = ['All', 'Mobile apps', 'Web apps', 'AI', 'SaaS', 'Our products'].map((label) => {
+    const filters = ['All', 'Mobile apps', 'Our products'].map((label) => {
       const on = label === sel;
       return {
         label, icon: CI[label], selected: String(on),
@@ -133,7 +130,7 @@ Component.prototype.template = function (S) {
       </section>
       {" "}
       {" "}
-      <section style={{"height": "2502px", "boxSizing": "border-box", "padding": "48px 24px 24px", "display": "flex", "flexDirection": "column", "gap": "32px"}}>
+      <section style={{"boxSizing": "border-box", "padding": "48px 24px 24px", "display": "flex", "flexDirection": "column", "gap": "32px"}}>
         {" "}
         <div style={{"display": "flex", "alignItems": "center", "justifyContent": "space-between", "gap": "24px", "padding": "0 24px"}}>
           {" "}
@@ -164,19 +161,11 @@ Component.prototype.template = function (S) {
         </div>
         {" "}
         {" "}
-        <DcLink href={"/portfolio/kestrel-health"} className={"portfolio--rsp-card"} style={{"height": "520px", "flexShrink": "0", "boxSizing": "border-box", "padding": "12px", "display": "grid", "gridTemplateColumns": "repeat(12, minmax(0, 1fr))", "gap": "40px", "borderRadius": "28px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 16px 36px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
+        <DcLink href={"/portfolio/seatsnaps"} className={"portfolio--rsp-card"} style={{"height": "520px", "flexShrink": "0", "boxSizing": "border-box", "padding": "12px", "display": "grid", "gridTemplateColumns": "repeat(12, minmax(0, 1fr))", "gap": "40px", "borderRadius": "28px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 16px 36px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
           {" "}
-          <div style={{"gridColumn": "span 7", "position": "relative", "borderRadius": "20px", "background": "#FBECEE", "overflow": "hidden", "display": "flex", "flexDirection": "column", "alignItems": "center", "justifyContent": "center", "gap": "10px"}}>
+          <div style={{"gridColumn": "span 7", "position": "relative", "borderRadius": "20px", "background": "#FBECEE", "overflow": "hidden"}}>
             {" "}
-            <svg width={"56"} height={"56"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#D59AA2"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-              <rect x={"3"} y={"3"} width={"18"} height={"18"} rx={"3"} />
-              <circle cx={"9"} cy={"9"} r={"2"} />
-              <path d={"M21 15l-5-5L5 21"} />
-            </svg>
-            {" "}
-            <span style={{"fontSize": "13px", "fontWeight": "700", "color": "#A3242F"}}>
-              {"Project image"}
-            </span>
+            <img src={"/assets/seatsnaps-hero.png"} alt={""} style={{"width": "100%", "height": "100%", "objectFit": "cover", "display": "block"}} />
             {" "}
             <span style={{"position": "absolute", "left": "16px", "top": "16px", "padding": "7px 14px", "borderRadius": "999px", "background": "#C2323F", "color": "#FFFFFF", "fontSize": "12px", "fontWeight": "800"}}>
               {"Featured project"}
@@ -195,22 +184,22 @@ Component.prototype.template = function (S) {
                     <path d={"M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z M11 18h2"} />
                   </svg>
                   <span>
-                    {"Mobile app"}
+                    {"Mobile + Web"}
                   </span>
                 </span>
                 {" "}
                 <span style={{"padding": "6px 12px", "borderRadius": "999px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "fontSize": "12px", "fontWeight": "700", "color": "#545A66"}}>
-                  {"Healthcare"}
+                  {"Events & ticketing"}
                 </span>
                 {" "}
               </div>
               {" "}
               <h2 style={{"margin": "0", "fontSize": "40px", "lineHeight": "1.1", "fontWeight": "800", "letterSpacing": "-0.03em"}}>
-                {"Kestrel Health"}
+                {"SeatSnaps"}
               </h2>
               {" "}
               <p style={{"margin": "0", "fontSize": "16px", "lineHeight": "1.6", "color": "#545A66", "fontWeight": "500"}}>
-                {"A clinic booking app that lets patients book a visit in a few taps, launched on both app stores in 21 days."}
+                {"A ticketing platform where people pick a real seat, pay, and walk in with a QR ticket that works offline."}
               </p>
               {" "}
               <div style={{"display": "grid", "gridTemplateColumns": "repeat(3, minmax(0, 1fr))", "gap": "8px", "paddingTop": "4px"}}>
@@ -220,7 +209,7 @@ Component.prototype.template = function (S) {
                     {"Platform"}
                   </span>
                   <span style={{"fontSize": "14px", "fontWeight": "800"}}>
-                    {"iOS & Android"}
+                    {"iOS, Android & Web"}
                   </span>
                 </div>
                 {" "}
@@ -229,7 +218,7 @@ Component.prototype.template = function (S) {
                     {"Timeline"}
                   </span>
                   <span style={{"fontSize": "14px", "fontWeight": "800"}}>
-                    {"21 days"}
+                    {"3 months"}
                   </span>
                 </div>
                 {" "}
@@ -267,19 +256,29 @@ Component.prototype.template = function (S) {
           {" "}
           {dcList(dcGet(S, "cases")).map((__it, __i) => { const S5 = { ...S, "c": __it, $index: __i }; return (<React.Fragment key={__i}>
               {" "}
-              <DcLink href={"/portfolio/kestrel-health"} className={"portfolio--rsp-card"} style={{"gridColumn": `span ${dcStr(dcGet(S5, "c.span"))}`, "height": "560px", "boxSizing": "border-box", "padding": "12px", "display": "flex", "flexDirection": "column", "borderRadius": "28px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 16px 36px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
+              <DcLink href={dcGet(S5, "c.href")} className={"portfolio--rsp-card"} style={{"gridColumn": `span ${dcStr(dcGet(S5, "c.span"))}`, "height": "560px", "boxSizing": "border-box", "padding": "12px", "display": "flex", "flexDirection": "column", "borderRadius": "28px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 16px 36px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
                 {" "}
                 <div style={{"position": "relative", "height": "320px", "flexShrink": "0", "borderRadius": "20px", "background": `${dcStr(dcGet(S5, "c.bg"))}`, "overflow": "hidden", "display": "flex", "flexDirection": "column", "alignItems": "center", "justifyContent": "center", "gap": "8px"}}>
                   {" "}
-                  <svg width={"48"} height={"48"} viewBox={"0 0 24 24"} fill={"none"} stroke={dcGet(S5, "c.phInk")} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                    <rect x={"3"} y={"3"} width={"18"} height={"18"} rx={"3"} />
-                    <circle cx={"9"} cy={"9"} r={"2"} />
-                    <path d={"M21 15l-5-5L5 21"} />
-                  </svg>
+                  {dcTruthy(dcGet(S5, "c.img")) ? (<>
+                    {" "}
+                    <img src={dcGet(S5, "c.img")} alt={""} style={{"position": "absolute", "inset": "0", "width": "100%", "height": "100%", "objectFit": "cover", "display": "block"}} />
+                    {" "}
+                  </>) : null}
                   {" "}
-                  <span style={{"fontSize": "13px", "fontWeight": "700", "color": `${dcStr(dcGet(S5, "c.phLabel"))}`}}>
-                    {"Project image"}
-                  </span>
+                  {dcTruthy(dcGet(S5, "c.showPh")) ? (<>
+                    {" "}
+                    <svg width={"48"} height={"48"} viewBox={"0 0 24 24"} fill={"none"} stroke={dcGet(S5, "c.phInk")} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                      <rect x={"3"} y={"3"} width={"18"} height={"18"} rx={"3"} />
+                      <circle cx={"9"} cy={"9"} r={"2"} />
+                      <path d={"M21 15l-5-5L5 21"} />
+                    </svg>
+                    {" "}
+                    <span style={{"fontSize": "13px", "fontWeight": "700", "color": `${dcStr(dcGet(S5, "c.phLabel"))}`}}>
+                      {"Project image"}
+                    </span>
+                    {" "}
+                  </>) : null}
                   {" "}
                   <span style={{"position": "absolute", "left": "14px", "top": "14px", "display": "flex", "alignItems": "center", "gap": "6px", "padding": "6px 12px 6px 10px", "borderRadius": "999px", "background": "rgba(255,255,255,0.95)", "fontSize": "12px", "fontWeight": "700"}}>
                     {" "}
@@ -337,17 +336,6 @@ Component.prototype.template = function (S) {
           {" "}
         </div>
         {" "}
-        <button type={"button"} style={{"alignSelf": "center", "display": "flex", "alignItems": "center", "gap": "10px", "height": "54px", "padding": "0 26px", "borderRadius": "16px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "boxShadow": "0 1px 2px rgba(20,22,26,0.06), 0 8px 18px -10px rgba(20,22,26,0.2)", "fontFamily": "inherit", "fontSize": "16px", "fontWeight": "700", "color": "#14161A", "cursor": "pointer"}}>
-          {" "}
-          <span>
-            {"Load more projects"}
-          </span>
-          {" "}
-          <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2.5"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-            <path d={"M12 5v14M5 12l7 7 7-7"} />
-          </svg>
-          {" "}
-        </button>
         {" "}
       </section>
       {" "}

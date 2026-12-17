@@ -155,7 +155,7 @@ input::placeholder,textarea::placeholder{color:#7A808C}
         <span style="display: flex; gap: 8px">
           <a href="#linkedin" aria-label="LinkedIn" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECEEF1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14161A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
           <a href="#instagram" aria-label="Instagram" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECEEF1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14161A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg></a>
-          <a href="#x" aria-label="X" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECEEF1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#14161A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg></a>
+          <a href="#facebook" aria-label="Facebook" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECEEF1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#14161A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
         </span>
       </div>
     </div>
@@ -216,8 +216,8 @@ class Component extends DCLogic {
       isMessage: this.state.tab === 'message',
       summary: d.dow + ' ' + d.date + ', ' + timeList[this.state.time],
       info: [
-        { label: 'Email', value: '[hello@rispit.com]', href: 'mailto:hello@rispit.com', icon: 'M3 5h18v14H3Z M3 7l9 6 9-6' },
-        { label: 'WhatsApp', value: '[+94 00 000 0000]', href: '#whatsapp', icon: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z' },
+        { label: 'Email', value: 'Contact@rispit.com', href: 'mailto:Contact@rispit.com', icon: 'M3 5h18v14H3Z M3 7l9 6 9-6' },
+        { label: 'Phone', value: '+94 77 552 7937', href: 'tel:+94775527937', icon: 'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z' },
         { label: 'Location', value: 'Jaffna, Sri Lanka', href: '#map', icon: 'M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z M12 7a3 3 0 1 0 0 6a3 3 0 0 0 0-6Z' },
         { label: 'Reply time', value: '[Within 1 working day]', href: '#contact', icon: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18Z M12 7v5l3 2' }
       ],

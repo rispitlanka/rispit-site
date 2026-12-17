@@ -66,15 +66,15 @@ Component.prototype.template = function (S) {
                 {" "}
               </DcLink>
               {" "}
-              <DcLink href={"#x"} aria-label={"X"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "boxShadow": "0 1px 2px rgba(20,22,26,0.06)"}}>
+              <DcLink href={"#facebook"} aria-label={"Facebook"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "boxShadow": "0 1px 2px rgba(20,22,26,0.06)"}}>
                 {" "}
                 <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2.2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                  <path d={"M4 4l16 16M20 4L4 20"} />
+                  <path d={"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"} />
                 </svg>
                 {" "}
               </DcLink>
               {" "}
-              <DcLink href={"mailto:hello@rispit.com"} aria-label={"Email"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "boxShadow": "0 1px 2px rgba(20,22,26,0.06)"}}>
+              <DcLink href={"mailto:Contact@rispit.com"} aria-label={"Email"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1", "boxShadow": "0 1px 2px rgba(20,22,26,0.06)"}}>
                 {" "}
                 <svg width={"18"} height={"18"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                   <rect x={"3"} y={"5"} width={"18"} height={"14"} rx={"2"} />
@@ -133,9 +133,6 @@ Component.prototype.template = function (S) {
                 {"Web App Development"}
               </DcLink>
               {" "}
-              <DcLink href={"/services/ecommerce-development"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
-                {"Ecommerce"}
-              </DcLink>
               {" "}
               <DcLink href={"/services/ui-ux-design"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
                 {"UI/UX Design"}
@@ -145,13 +142,7 @@ Component.prototype.template = function (S) {
                 {"AI Integration"}
               </DcLink>
               {" "}
-              <DcLink href={"/services/content-creation"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
-                {"Content Creation"}
-              </DcLink>
               {" "}
-              <DcLink href={"/services/it-consultation"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
-                {"IT Consultation"}
-              </DcLink>
               {" "}
             </div>
             {" "}
@@ -164,13 +155,13 @@ Component.prototype.template = function (S) {
               {"Get in touch"}
             </span>
             {" "}
-            <DcLink href={"mailto:hello@rispit.com"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
-              {"[hello@rispit.com]"}
+            <DcLink href={"mailto:Contact@rispit.com"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
+              {"Contact@rispit.com"}
             </DcLink>
             {" "}
-            <span style={{"fontSize": "15px", "fontWeight": "600", "color": "#545A66"}}>
-              {"[Your phone number]"}
-            </span>
+            <DcLink href={"tel:+94775527937"} style={{"fontSize": "15px", "fontWeight": "600", "textDecoration": "none"}}>
+              {"+94 77 552 7937"}
+            </DcLink>
             {" "}
             <DcLink href={"/contact"} style={{"marginTop": "6px", "alignSelf": "flex-start", "display": "flex", "alignItems": "center", "gap": "8px", "height": "46px", "padding": "0 18px", "borderRadius": "14px", "background": "#C2323F", "color": "#FFFFFF", "fontSize": "15px", "fontWeight": "700", "textDecoration": "none", "boxShadow": "inset 0 1px 0 rgba(255,255,255,0.28), 0 8px 18px -8px rgba(194,50,63,0.65)"}}>
               {" "}

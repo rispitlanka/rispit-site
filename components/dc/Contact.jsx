@@ -37,8 +37,8 @@ class Component extends DCLogic {
       isMessage: this.state.tab === 'message',
       summary: d.dow + ' ' + d.date + ', ' + timeList[this.state.time],
       info: [
-        { label: 'Email', value: '[hello@rispit.com]', href: 'mailto:hello@rispit.com', icon: 'M3 5h18v14H3Z M3 7l9 6 9-6' },
-        { label: 'WhatsApp', value: '[+94 00 000 0000]', href: '#whatsapp', icon: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z' },
+        { label: 'Email', value: 'Contact@rispit.com', href: 'mailto:Contact@rispit.com', icon: 'M3 5h18v14H3Z M3 7l9 6 9-6' },
+        { label: 'Phone', value: '+94 77 552 7937', href: 'tel:+94775527937', icon: 'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z' },
         { label: 'Location', value: 'Jaffna, Sri Lanka', href: '#map', icon: 'M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z M12 7a3 3 0 1 0 0 6a3 3 0 0 0 0-6Z' },
         { label: 'Reply time', value: '[Within 1 working day]', href: '#contact', icon: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18Z M12 7v5l3 2' }
       ],
@@ -385,9 +385,9 @@ Component.prototype.template = function (S) {
                 </svg>
               </DcLink>
               {" "}
-              <DcLink href={"#x"} aria-label={"X"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
+              <DcLink href={"#facebook"} aria-label={"Facebook"} style={{"width": "44px", "height": "44px", "display": "flex", "alignItems": "center", "justifyContent": "center", "borderRadius": "12px", "background": "#FFFFFF", "border": "1px solid #ECEEF1"}}>
                 <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#14161A"} strokeWidth={"2.2"} strokeLinecap={"round"} aria-hidden={"true"}>
-                  <path d={"M4 4l16 16M20 4L4 20"} />
+                  <path d={"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"} />
                 </svg>
               </DcLink>
               {" "}

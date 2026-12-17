@@ -259,24 +259,6 @@ Component.prototype.template = function (S) {
               <path d={"M9 6l6 6-6 6"} />
             </svg>
           </DcLink>
-          <DcLink href={"/services/ecommerce-development"} style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "14px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
-            <span style={{"width": "46px", "height": "46px", "flexShrink": "0", "borderRadius": "14px", "background": "#FFFFFF", "boxShadow": "0 1px 2px rgba(20,22,26,0.08), 0 6px 14px -8px rgba(20,22,26,0.2)", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
-              <svg width={"21"} height={"21"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                <path d={"M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"} />
-              </svg>
-            </span>
-            <span style={{"flexGrow": "1", "display": "flex", "flexDirection": "column", "gap": "2px"}}>
-              <span style={{"fontSize": "16px", "fontWeight": "800"}}>
-                {"Ecommerce Development"}
-              </span>
-              <span style={{"fontSize": "13px", "fontWeight": "500", "color": "#545A66"}}>
-                {"Online stores that sell"}
-              </span>
-            </span>
-            <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-              <path d={"M9 6l6 6-6 6"} />
-            </svg>
-          </DcLink>
           <DcLink href={"/services/ui-ux-design"} style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "14px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
             <span style={{"width": "46px", "height": "46px", "flexShrink": "0", "borderRadius": "14px", "background": "#FFFFFF", "boxShadow": "0 1px 2px rgba(20,22,26,0.08), 0 6px 14px -8px rgba(20,22,26,0.2)", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
               <svg width={"21"} height={"21"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -307,42 +289,6 @@ Component.prototype.template = function (S) {
               </span>
               <span style={{"fontSize": "13px", "fontWeight": "500", "color": "#545A66"}}>
                 {"Assistants, search and automation"}
-              </span>
-            </span>
-            <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-              <path d={"M9 6l6 6-6 6"} />
-            </svg>
-          </DcLink>
-          <DcLink href={"/services/content-creation"} style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "14px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
-            <span style={{"width": "46px", "height": "46px", "flexShrink": "0", "borderRadius": "14px", "background": "#FFFFFF", "boxShadow": "0 1px 2px rgba(20,22,26,0.08), 0 6px 14px -8px rgba(20,22,26,0.2)", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
-              <svg width={"21"} height={"21"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                <path d={"M15 10l5-3v10l-5-3Z M3 6h12v12H3Z"} />
-              </svg>
-            </span>
-            <span style={{"flexGrow": "1", "display": "flex", "flexDirection": "column", "gap": "2px"}}>
-              <span style={{"fontSize": "16px", "fontWeight": "800"}}>
-                {"Content Creation"}
-              </span>
-              <span style={{"fontSize": "13px", "fontWeight": "500", "color": "#545A66"}}>
-                {"Copy, videos and visuals"}
-              </span>
-            </span>
-            <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-              <path d={"M9 6l6 6-6 6"} />
-            </svg>
-          </DcLink>
-          <DcLink href={"/services/it-consultation"} style={{"display": "flex", "alignItems": "center", "gap": "14px", "padding": "14px", "borderRadius": "20px", "background": "#F7F8FA", "border": "1px solid #ECEEF1", "boxShadow": "inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(20,22,26,0.04), 0 14px 30px -18px rgba(20,22,26,0.2)", "textDecoration": "none", "color": "#14161A"}}>
-            <span style={{"width": "46px", "height": "46px", "flexShrink": "0", "borderRadius": "14px", "background": "#FFFFFF", "boxShadow": "0 1px 2px rgba(20,22,26,0.08), 0 6px 14px -8px rgba(20,22,26,0.2)", "display": "flex", "alignItems": "center", "justifyContent": "center"}}>
-              <svg width={"21"} height={"21"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                <path d={"M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18Z M15.5 8.5l-2 5-5 2 2-5Z"} />
-              </svg>
-            </span>
-            <span style={{"flexGrow": "1", "display": "flex", "flexDirection": "column", "gap": "2px"}}>
-              <span style={{"fontSize": "16px", "fontWeight": "800"}}>
-                {"IT Consultation"}
-              </span>
-              <span style={{"fontSize": "13px", "fontWeight": "500", "color": "#545A66"}}>
-                {"Clear technical advice"}
               </span>
             </span>
             <svg width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"#C2323F"} strokeWidth={"2.6"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>

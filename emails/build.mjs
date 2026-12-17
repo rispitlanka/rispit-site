@@ -91,7 +91,7 @@ const footer = (base, note, linkLabel, linkHref) => `
     <td style="padding:0 4px"><a href="[Instagram URL]">${img(base, 'social-instagram.png', 34, 34, 'Instagram')}</a></td>
     <td style="padding:0 4px"><a href="[X URL]">${img(base, 'social-x.png', 34, 34, 'X')}</a></td>
   </tr></table>
-  <div style="padding-top:14px;font-size:12px;line-height:19px;font-weight:500;color:${MUTED}">Rispit · Jaffna, Sri Lanka · [hello@rispit.com]<br>${note}</div>
+  <div style="padding-top:14px;font-size:12px;line-height:19px;font-weight:500;color:${MUTED}">Rispit · Jaffna, Sri Lanka · Contact@rispit.com<br>${note}</div>
   <div style="padding-top:14px;font-size:12px;font-weight:600;color:#7A808C"><a href="${SITE}/privacy" style="color:${MUTED}">Privacy Policy</a> · <a href="${linkHref}" style="color:${MUTED}">${linkLabel}</a></div>
 </td></tr>`;
 
